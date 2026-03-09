@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JS Execution Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>JavaScript Execution Visualizer</h1>
+
+<textarea id="codeInput" placeholder="Paste JavaScript code here"></textarea>
+
+<button onclick="analyzeCode()">Run Visualization</button>
+
+<div class="container">
+
+  <div class="box">
+    <h2>Call Stack</h2>
+    <ul id="callStack"></ul>
+  </div>
+
+  <div class="box">
+    <h2>Microtask Queue</h2>
+    <ul id="microtaskQueue"></ul>
+  </div>
+
+  <div class="box">
+    <h2>Macrotask Queue</h2>
+    <ul id="macrotaskQueue"></ul>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
